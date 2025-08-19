@@ -1,0 +1,1 @@
+React frontend lives here. Deploy separately on Vercel or Netlify.
